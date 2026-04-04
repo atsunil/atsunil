@@ -35,13 +35,25 @@
 
 ---
 
-### 📈 GitHub Stats
+### 📊 GitHub Stats
 
+<!-- Visitor Badge - 100% reliable -->
+![Visitor Count](https://komarev.com/ghpvc/?username=atsunil&color=blue&style=flat)
+
+<!-- GitHub Profile Trophy - very reliable -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=atsunil&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atsunil&layout=compact&theme=tokyonight" height="150"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=atsunil&theme=tokyonight&row=1&column=6&no-frame=true" />
 </p>
 
+<!-- Streak Stats from demolab - more reliable than main vercel -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=atsunil&theme=tokyonight&hide_border=true" />
+</p>
+
+<!-- Top Languages - this one still works on vercel -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atsunil&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 ---
 
 ### 📫 Connect with Me
